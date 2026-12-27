@@ -1,0 +1,319 @@
+@media (max-width: 1535px) {
+}
+/*===================================================================================================================*/
+
+@media (max-width: 1279px) {
+  .nav-bar {
+    width: 95%;
+  }
+
+  .nav-links ul {
+    display: none;
+  }
+
+  .nav-button button {
+    display: none;
+  }
+
+  /*======================================================================================================*/
+
+  .articles-section {
+    width: 100%;
+    margin: 0px;
+  }
+
+  .left-articles {
+    width: 70%;
+  }
+
+  .right-articles {
+    width: 29%;
+  }
+  /*======================================================================================================*/
+
+  .authors-section {
+    width: 100%;
+  }
+
+  .authors-section .founder-cards {
+    justify-content: space-evenly;
+  }
+
+  .authors-section .founder-card {
+    width: 46.5%;
+  }
+
+  .authors-section .founder-card.card-3 {
+    margin-right: 47%;
+    margin-top: 30px;
+  }
+
+  .join-section {
+    width: 100%;
+  }
+
+  .join-section .join-section-left {
+    width: 45%;
+  }
+
+  .join-section-right {
+    width: 45%;
+  }
+
+  .footer-section {
+    width: 100%;
+  }
+
+  .footer-section .buttom-footer p {
+    width: 100%;
+    text-align: center;
+  }
+  .footer-section .buttom-footer .footer-links {
+    width: 100%;
+    text-align: center;
+  }
+  .footer-section .left-footer {
+    width: 38%;
+  }
+  .footer-section .middle-footer {
+    width: 16%;
+  }
+  .footer-section .right-footer {
+    width: 36%;
+  }
+}
+
+/*================================================================================================================*/
+
+@media (max-width: 1170px) {
+  .hero-content {
+    margin-left: 0px;
+  }
+  .left-hero {
+    width: 100%;
+  }
+
+  .left-hero .br-1 {
+    display: none;
+  }
+
+  .right-hero {
+    margin-top: 50px;
+    width: 80%;
+    rotate: 0deg;
+  }
+
+  .left-articles {
+    width: 100%;
+  }
+
+  .right-articles {
+    width: 100%;
+  }
+
+  .authors-section .founder-card {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .authors-section .founder-card.card-3 {
+    margin-right: 0px;
+    margin-top: 0px;
+  }
+
+  .join-section {
+    padding-inline: 30px;
+  }
+
+  .join-section .join-section-left {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .join-section-right {
+    width: 100%;
+  }
+
+  .footer-section .left-footer {
+    width: 90%;
+  }
+  .footer-section .middle-footer {
+    width: 20%;
+  }
+  .footer-section .right-footer {
+    width: 65%;
+  }
+}
+
+/*===========================================================================================================*/
+
+@media (max-width: 1023px) {
+  .nav-bar .logo a .logo-1 {
+    font-size: 24.25px;
+  }
+
+  .nav-bar .logo a .logo-2 {
+    font-size: 24.25px;
+  }
+}
+
+/*===========================================================================================================*/
+
+@media (max-width: 767px) {
+  .nav-bar .logo {
+    width: 50%;
+  }
+  .nav-bar .logo a .logo-1 {
+    font-size: 18px;
+  }
+
+  .nav-bar .logo a .logo-2 {
+    font-size: 18px;
+  }
+
+  .left-articles .head-left-articles h3 {
+    font-size: 35px;
+  }
+
+  .left-articles .article-content .about-article .about-info {
+    align-items: end;
+  }
+
+  .left-articles .aricle {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .authors-section .founder-card-head img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .authors-section .founder-card .founder-card-content h4 {
+    font-size: 20px;
+  }
+
+  .authors-section .founder-card .founder-card-content p.card-p-2 {
+    font-size: 14px;
+  }
+
+  .authors-section .founder-card .founder-card-content li {
+    width: 40px;
+    height: 40px;
+  }
+
+  .authors-section .founder-card .founder-card-content img {
+    height: 20px;
+  }
+
+  .footer-section .left-footer {
+    width: 90%;
+  }
+  .footer-section .middle-footer {
+    width: 90%;
+  }
+  .footer-section .right-footer {
+    width: 90%;
+  }
+
+  .join-section .join-section-left .feature-button button {
+    font-size: 18px;
+  }
+}
+
+/*===========================================================================================================*/
+
+@media (max-width: 639px) {
+  .left-articles .head-left-articles .fresh {
+    display: none;
+  }
+
+  .left-articles .article-content .about-article .about-info .infoo {
+    width: 100%;
+    margin-left: 0px;
+    justify-content: flex-start;
+  }
+
+  .left-articles .article-content .about-article .about-info .infoo span {
+    margin-left: 0px;
+  }
+}
+
+/*===========================================================================================================*/
+
+@media (max-width: 600px) {
+  .left-articles .article-content .about-article .author {
+    width: 100%;
+  }
+
+  .join-section .join-section-left .feature-button button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .authors-section .founder-card-head img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .authors-section .founder-card-head .founder-label {
+    font-size: 8px;
+  }
+
+  .authors-section .founder-card .founder-card-content h4 {
+    font-size: 18px;
+  }
+
+  .authors-section .founder-card .founder-card-content p.card-p-2 {
+    font-size: 10px;
+  }
+
+  .authors-section .founder-card .founder-card-content li {
+    width: 35px;
+    height: 35px;
+  }
+
+  .authors-section .founder-card .founder-card-content img {
+    height: 15px;
+  }
+}
+
+@media (max-width: 430px) {
+  .left-hero h1 {
+    font-size: 55px;
+  }
+  .left-hero .hero-buttons button {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .authors-section .founder-card .founder-card-content h4 {
+    font-size: 14px;
+  }
+
+  .authors-section .founder-card .founder-card-content p.card-p-1 {
+    font-size: 10px;
+  }
+
+  .authors-section .founder-card-head img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .authors-section .founder-card .founder-card-content ul {
+    justify-content: flex-start;
+    padding-left: 20px;
+  }
+
+  .authors-section .founder-card-head .founder-label {
+    font-size: 6px;
+  }
+
+  .authors-section .founder-card .founder-card-content li {
+    width: 35px;
+    height: 35px;
+  }
+}
